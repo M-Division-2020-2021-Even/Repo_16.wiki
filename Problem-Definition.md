@@ -1,7 +1,9 @@
 
 | Need Statement:  | ***Bio Mimic Bot*** |
-|------------------|-----------------|
-
+|-------------------|-----------------------------|
+| Designers:  | ***Athar Wani, Prajwal Patil, D Shreyas, Hrishikesh*** |
+| Client:  | ***Ms. Jyoti Gadad*** |
+| Users:  | ***Customers*** |
 
 | Sl no. | Question | Answer | Objective / Function  / Constraint  |
 |--------|----------|--------|-------------------------------------|
