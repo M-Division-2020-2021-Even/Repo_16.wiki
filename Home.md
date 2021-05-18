@@ -1,10 +1,14 @@
-# Welcome to the Repo_16 wiki! - A repository of Team 16
+## Welcome to the Repo_16 wiki! - A repository of Team 16
 
-# Team Details
-## Team **16** 
-## **SUBJECT**: _Engineering Exploration_
-### Div **M**
+
+| Team Details                            |
+|---------------------------------------------|
+| Team **16**                            |
+| **SUBJECT**: _Engineering Exploration_ |
+| Div **M**                             |
+
 ---------------------
+
 |S.no.|Name|USN|Roll no.|Github Username|
 |------|----|---|-------|---------------|
 |01|Athar Wani|**1302**|_01fe20bcs054_|**[@WaniAthar](https://www.github.com/WaniAthar)**|
