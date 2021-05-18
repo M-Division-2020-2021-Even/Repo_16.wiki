@@ -1,17 +1,17 @@
 ## Welcome to the Repo_16 wiki! - A repository of Team 16
 
-
-| Team Details                            |
-|---------------------------------------------|
+     <!--- team details -->
+| Team Details                           |
+| -------------------------------------- |
 | Team **16**                            |
 | **SUBJECT**: _Engineering Exploration_ |
-| Div **M**                             |
+| Div **M**                              |
 
 ---------------------
-
-|S.no.|Name|Roll no.|USN|Github Username|
-|------|----|---|-------|---------------|
-|01|Athar Wani|**1302**|_01fe20bcs054_|**[@WaniAthar](https://www.github.com/WaniAthar)**|
-|02|Prajwal Patil|**1320**|_01fe20bcs232_|**[@prajwalpatilcodes](https://www.github.com/prajwalpatilcodes)**|
-|03|D Shreyas|**1331**|_01fe20bec136_|**[@UsernameShreyas](https://www.github.com/UsernameShreyas)**|
-|04|Hrishikesh|**1357**|_01fe20bec041_|**[@Hrishikesh64](https://www.github.com/Hrishikesh64)**|
+<!--- Table of Contents-->
+| S.no. | Name          | Roll no. | USN            | Github Username                                                    |
+| ----- | ------------- | -------- | -------------- | ------------------------------------------------------------------ |
+| 01    | Athar Wani    | **1302** | _01fe20bcs054_ | **[@WaniAthar](https://www.github.com/WaniAthar)**                 |
+| 02    | Prajwal Patil | **1320** | _01fe20bcs232_ | **[@prajwalpatilcodes](https://www.github.com/prajwalpatilcodes)** |
+| 03    | D Shreyas     | **1331** | _01fe20bec136_ | **[@UsernameShreyas](https://www.github.com/UsernameShreyas)**     |
+| 04    | Hrishikesh    | **1357** | _01fe20bec041_ | **[@Hrishikesh64](https://www.github.com/Hrishikesh64)**           |
