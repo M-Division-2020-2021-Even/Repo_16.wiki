@@ -1,6 +1,6 @@
 ## Welcome to the Repo_16 wiki! - A repository of Team 16
 
-     <!--- team details -->
+<!--- team details -->
 | Team Details                           |
 | -------------------------------------- |
 | Team **16**                            |
