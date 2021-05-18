@@ -13,5 +13,5 @@
 |------|----|---|-------|---------------|
 |01|Athar Wani|**1302**|_01fe20bcs054_|**[@WaniAthar](https://www.github.com/WaniAthar)**|
 |02|Prajwal Patil|**1320**|_01fe20bcs232_|**[@prajwalpatilcodes](https://www.github.com/prajwalpatilcodes)**|
-|03|D Shreyas|**1331**|_01fe20bec136_|**[@Shreyas](https://www.github.com/Shreyas)**|
+|03|D Shreyas|**1331**|_01fe20bec136_|**[@UsernameShreyas](https://www.github.com/UsernameShreyas)**|
 |04|Hrishikesh|**1357**|_01fe20bec041_|**[@Hrishikesh64](https://www.github.com/Hrishikesh64)**|
