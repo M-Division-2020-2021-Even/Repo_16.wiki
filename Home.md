@@ -9,7 +9,7 @@
 
 ---------------------
 
-|S.no.|Name|USN|Roll no.|Github Username|
+|S.no.|Name|Roll no.|USN|Github Username|
 |------|----|---|-------|---------------|
 |01|Athar Wani|**1302**|_01fe20bcs054_|**[@WaniAthar](https://www.github.com/WaniAthar)**|
 |02|Prajwal Patil|**1320**|_01fe20bcs232_|**[@prajwalpatilcodes](https://www.github.com/prajwalpatilcodes)**|
