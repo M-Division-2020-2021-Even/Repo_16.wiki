@@ -9,6 +9,7 @@
 
 ---------------------
 <!--- Table of Contents-->
+### Team Details
 | S.no. | Name          | Roll no. | USN            | Github Username                                                    |
 | ----- | ------------- | -------- | -------------- | ------------------------------------------------------------------ |
 | 01    | Athar Wani    | **1302** | _01fe20bcs054_ | **[@WaniAthar](https://www.github.com/WaniAthar)**                 |
