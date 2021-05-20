@@ -7,7 +7,7 @@
 <!--- edit this one 👇 by writing answers -->
 | SI. no | Question                                          | Answer                                  | Objective / Function / Constraint |
 | ------ | ------------------------------------------------- | --------------------------------------- | --------------------------------- |
-| 01     | What is the purpose of this machine?              | **Moving Objects                        | *Function*                        |
+| 01     | What is the purpose of this machine?              | **Moving Objects**                        | *Function*                        |
 | 02     | Is it supposed to be automated or manual?         | **Automated**                           | *Function*                        |
 | 03     | What should be the size of the machine?           | **As required for the client**           | <!---write your option here-->    |
 | 04     | What should be the maximum weight of the machine? | **5kg approx**                          | *Objective*                       |
