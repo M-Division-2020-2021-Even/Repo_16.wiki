@@ -1,7 +1,7 @@
 ## Welcome to the Repo_16 wiki! - A repository of Team 16
 
 <!--- team details -->
-| Team Details                           |
+| Details                           |
 | -------------------------------------- |
 | Team **16**                            |
 | **SUBJECT**: _Engineering Exploration_ |
