@@ -7,9 +7,9 @@
 <!--- edit this one 👇 by writing answers -->
 | SI. no | Question                                          | Answer                                  | Objective / Function / Constraint |
 | ------ | ------------------------------------------------- | --------------------------------------- | --------------------------------- |
-| 01     | What is the purpose of this machine?              | <!---write your answer here-->          | *Function*                        |
+| 01     | What is the purpose of this machine?              | **Moving Objects                        | *Function*                        |
 | 02     | Is it supposed to be automated or manual?         | **Automated**                           | *Function*                        |
-| 03     | What should be the size of the machine?           | <!---write your answer here-->          | <!---write your option here-->    |
+| 03     | What should be the size of the machine?           | **As required for the client**           | <!---write your option here-->    |
 | 04     | What should be the maximum weight of the machine? | **5kg approx**                          | *Objective*                       |
 | 05     | What kind of movements you want to replicate?     | **Humanoid movements**                  | *Function*                        |
 | 06     | What should be the maximum cost of the machine?   | **6000-7000 INR**                       | *Constraint*                      |
