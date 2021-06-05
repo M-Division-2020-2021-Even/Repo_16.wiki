@@ -6,4 +6,4 @@
 ### An industrial robot arm increases the speed of the manufacturing process, accuracy and precision. These robotic arms cut down on worker error and labour costs.
 ### The industrial robotic arm, which is usually made of steel or cast iron is built from the base up, ending with the wrist and whatever end effector is needed to perform the arm’s chosen task. A robotic controller rotates motors that are attached to each joint. Some of the larger arms, used to lift heavy payloads, are run by hydraulic and pneumatic means.
 
-### Reference :[Click here for reference](https://www.robots.com/articles/the-industrial-robotic-arm-an-engineering-marvel)
+### _Reference :[Click here for reference](https://www.robots.com/articles/the-industrial-robotic-arm-an-engineering-marvel)_
